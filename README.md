@@ -1,3 +1,3 @@
 # Naymul Hasan Tanvir
 
-I'm a Software Engineer from Dhaka, Bangladesh with nearly five years of hands-on experience shipping scalable
+I'm a Software Engineer from Dhaka, Bangladesh with nearly five years of hands-on experience shipping scalable web and mobile
