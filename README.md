@@ -1,3 +1,3 @@
 # Naymul Hasan Tanvir
 
-I'm a Software Engineer from Dhaka, Bangladesh with nearly five years of hands-on experience shipping scalable web and mobile products. My home base is the WordPress ecosystem, where I architect custom plugins, power eCommerce stores with WooCommerce, and help move the platform forward for
+I'm a Software Engineer from Dhaka, Bangladesh with nearly five years of hands-on experience shipping scalable web and mobile products. My home base is the WordPress ecosystem, where I architect custom plugins, power eCommerce stores with WooCommerce, and help move the platform forward for the community that made
