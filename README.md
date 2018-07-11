@@ -2,4 +2,4 @@
 
 I'm a Software Engineer from Dhaka, Bangladesh with nearly five years of hands-on experience shipping scalable web and mobile products. My home base is the WordPress ecosystem, where I architect custom plugins, power eCommerce stores with WooCommerce, and help move the platform forward for the community that made my career possible.
 
-I care about clean architecture, thoughtful UX, and code that ages well. From a bespoke WordPress plugin to a cross-platform React Native application used by real people every day, I enjoy every step of the journey, from the first sketch on a notebook page to the final production rollout. I am always learning, always iterating,
+I care about clean architecture, thoughtful UX, and code that ages well. From a bespoke WordPress plugin to a cross-platform React Native application used by real people every day, I enjoy every step of the journey, from the first sketch on a notebook page to the final production rollout. I am always learning, always iterating, and always hungry
