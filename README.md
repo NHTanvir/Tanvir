@@ -4,4 +4,4 @@ I'm a Software Engineer from Dhaka, Bangladesh with nearly five years of hands-o
 
 I care about clean architecture, thoughtful UX, and code that ages well. From a bespoke WordPress plugin to a cross-platform React Native application used by real people every day, I enjoy every step of the journey, from the first sketch on a notebook page to the final production rollout. I am always learning, always iterating, and always hungry for the next meaningful problem to solve.
 
-##
+## What I do
