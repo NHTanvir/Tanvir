@@ -6,4 +6,4 @@ I care about clean architecture, thoughtful UX, and code that ages well. From a 
 
 ## What I do
 
-On the web
+On the web side, I work
