@@ -6,4 +6,4 @@ I care about clean architecture, thoughtful UX, and code that ages well. From a 
 
 ## What I do
 
-On the web side, I work primarily with PHP and JavaScript. I build WordPress plugins from the ground up, write custom Gutenberg blocks, extend WooCommerce for unusual business needs, and design REST endpoints that hold up under real production load. I am comfortable inside the WordPress core too. I read the source, I follow the trac tickets, and I try to write code that fits the way the platform thinks rather than fighting it. The best plugin is the one a stranger can drop into a site
+On the web side, I work primarily with PHP and JavaScript. I build WordPress plugins from the ground up, write custom Gutenberg blocks, extend WooCommerce for unusual business needs, and design REST endpoints that hold up under real production load. I am comfortable inside the WordPress core too. I read the source, I follow the trac tickets, and I try to write code that fits the way the platform thinks rather than fighting it. The best plugin is the one a stranger can drop into a site and forget about.
