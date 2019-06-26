@@ -10,4 +10,4 @@ On the web side, I work primarily with PHP and JavaScript. I build WordPress plu
 
 On the frontend, I work with React and Next.js. I build interfaces that prioritize clarity over cleverness, that respect the user's time and attention, and that hold up gracefully on slow networks and old devices. I have shipped marketing sites, dashboards, internal tools, and consumer apps, and I have learned that the same principles apply to all of them. Good design is invisible. Bad design gets in the way.
 
-On mobile, I work with React Native through Expo. I have shipped apps
+On mobile, I work with React Native through Expo. I have shipped apps to both the
