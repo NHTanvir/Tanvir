@@ -12,3 +12,4 @@ On the frontend, I work with React and Next.js. I build interfaces that prioriti
 
 On mobile, I work with React Native through Expo. I have shipped apps to both the App Store and Google Play, handled the long tail of platform-specific quirks, and learned how to keep a codebase small and shippable as the product grows. I treat mobile as a first-class platform, not an afterthought. The phone is where most of my users actually live.
 
+## How I
