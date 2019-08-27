@@ -14,4 +14,4 @@ On mobile, I work with React Native through Expo. I have shipped apps to both th
 
 ## How I work
 
-I write tests when they earn their keep.
+I write tests when they earn their keep. I write documentation
