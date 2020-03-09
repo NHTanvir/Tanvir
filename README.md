@@ -16,4 +16,4 @@ On mobile, I work with React Native through Expo. I have shipped apps to both th
 
 I write tests when they earn their keep. I write documentation when someone else will read it. I write small commits with clear messages because I read git history more than I write it. I prefer to remove code over adding it, and I prefer boring solutions over clever ones unless the cleverness is genuinely earning something in return.
 
-I work well alone
+I work well alone and well in
