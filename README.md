@@ -18,4 +18,6 @@ I write tests when they earn their keep. I write documentation when someone else
 
 I work well alone and well in teams. I am comfortable taking a vague problem and producing a concrete proposal, and I am comfortable taking a concrete proposal and producing working software. I ask questions early, I push back when I disagree, and I commit fully once a decision is made. Disagreement is cheap before the work starts and expensive after.
 
-I read more code than I write. I learn from open source projects, from old codebases, from colleagues who have seen more than I have, and from the long tail of bugs that taught me something I did not know I needed to know. Every project leaves a mark. I try to keep the good marks and discard the bad
+I read more code than I write. I learn from open source projects, from old codebases, from colleagues who have seen more than I have, and from the long tail of bugs that taught me something I did not know I needed to know. Every project leaves a mark. I try to keep the good marks and discard the bad habits.
+
+## What
