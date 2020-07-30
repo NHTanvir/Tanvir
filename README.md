@@ -21,3 +21,5 @@ I work well alone and well in teams. I am comfortable taking a vague problem and
 I read more code than I write. I learn from open source projects, from old codebases, from colleagues who have seen more than I have, and from the long tail of bugs that taught me something I did not know I needed to know. Every project leaves a mark. I try to keep the good marks and discard the bad habits.
 
 ## What I want next
+
+I want
