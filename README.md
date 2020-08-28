@@ -22,4 +22,4 @@ I read more code than I write. I learn from open source projects, from old codeb
 
 ## What I want next
 
-I want to work on problems that matter, with people who care, on products that get better instead of worse
+I want to work on problems that matter, with people who care, on products that get better instead of worse over time. I want
