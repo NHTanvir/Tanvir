@@ -24,4 +24,4 @@ I read more code than I write. I learn from open source projects, from old codeb
 
 I want to work on problems that matter, with people who care, on products that get better instead of worse over time. I want to keep growing as an engineer and as a teammate. I want to build things that outlast the meeting that decided them. That is the short version. The long version is everything above, and the longer version is the work itself.
 
-Thanks for reading. If any of this resonates, reach out. I'm always open to a good conversation about clean code,
+Thanks for reading. If any of this resonates, reach out. I'm always open to a good conversation about clean code, hard problems, and
